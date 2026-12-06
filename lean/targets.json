@@ -24,6 +24,30 @@
           "value": "这给出了问题 1.10 在两个圈、五个附接点时可达到的圈长及其最优下界。"
         }
       },
+      "review": {
+        "boundary_cases": "The asserted minimum includes feasibility at exactly ten and excludes every common length below ten. A feasible cycle length must be at least three.",
+        "correspondence": {
+          "conclusion": "The final IsLeast statement combines the existence of a valid length-ten construction with the universal lower bound of ten.",
+          "correspondence": "TwoCycles.cycles advances the second coordinate modulo L within each copy. The set fiveNodeLengths enumerates existence over bases and labels. Instantiating it at two and taking IsLeast at ten matches the stated problem.",
+          "definitions": "The weighted join sums incoming labels minus outgoing labels, directs each cross arc according to its sign and counts distinct incident vertices on the finite base.",
+          "hypotheses": "The base is asymmetric and has a consecutive DDM labelling. The unshifted join includes the offset consecutive bijection, weight bounds, asymmetry, DDM labelling and exactly five attachment sites.",
+          "reviewer": "site-review-d9z9f9uE0Oq8rUDVemOm_VLiU_yC6094YiYkziF0TXA",
+          "scope": "The paper asks an open family question for all p and s. This submission covers only the restricted published result with p = 2 and s = 5, credited to trureturing.",
+          "source_statement": "The frozen source asks for the smallest common length among two directed cycles which form a five-node ornament on some admissible base."
+        },
+        "dependencies": "The proposition uses Mathlib definitions of finite sums, oriented graphs, bijection on a set and IsLeast. The named trureturing theorem gives the restricted prior result.",
+        "domains": "Cycle positions are pairs in Fin 2 × Fin L with L at least three. The finite oriented base ranges over every finite type and has its own integer labels.",
+        "evidence": {
+          "audit_sha256": "e023c6a2dee0a3d2c5bed0a1d0270f464bcc30feb3224cd19dd68ec2ee22e308",
+          "owner_pull_request": 4,
+          "proposal_sha256": "5aa635f8883c528376aa781520e641dbc949d0484f1cc7c0265590e4404389a5"
+        },
+        "nonvacuity": "IsLeast supplies a construction at length ten as its membership component. Five occupied base vertices are explicitly required by the cardinality equality.",
+        "preparer": "site-publication-61a502c106e3e8466c9b93c5fe03f4dc6cffa684",
+        "reviewer": "site-review-d9z9f9uE0Oq8rUDVemOm_VLiU_yC6094YiYkziF0TXA",
+        "source_sha256": "cc5161bcfd9b36a3d0f5e4767af590943e7cb642492af4d765a60ad4c7e5a733",
+        "target_digest": "e85e7e6d63c424574f73bf25a5f6ef4b50f9b71dcfc67597550e61bcb456e3c2"
+      },
       "source": {
         "authors": [
           "Roza Aceska",
@@ -37,7 +61,7 @@
         "revision": "61a502c106e3e8466c9b93c5fe03f4dc6cffa684",
         "sha256": "cc5161bcfd9b36a3d0f5e4767af590943e7cb642492af4d765a60ad4c7e5a733"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "e85e7e6d63c424574f73bf25a5f6ef4b50f9b71dcfc67597550e61bcb456e3c2"
     }
   }

@@ -1,4 +1,8 @@
 {
+  "reserved_files": [
+    {"cost":"unmeasured","edges":[{"kind":"runtime-input","to":"file:.github/workflows/paper-proof.yml"}],"owner":"verification","selector":{"path":"lean/proofs/proposition/Solution.lean"},"surface":"product","verification":{"role":"data","roots":[]}},
+    {"cost":"unmeasured","edges":[{"kind":"runtime-input","to":"file:.github/workflows/paper-proof.yml"}],"owner":"verification","selector":{"directory":"lean/proofs/proposition/Modules","suffix":".lean"},"surface":"product","verification":{"role":"data","roots":[]}}
+  ],
   "schema_version": 2,
   "status": "active",
   "files": [
@@ -589,7 +593,9 @@
     {"path": "trureturing.lock.json", "owner": "publication", "surface": "product", "cost": "unmeasured", "edges": [{"kind": "test-execution", "to": "test:tbook"}], "verification": {"role": "data", "roots": []}},
     {"path": "lean/preparation/portal-publication/README.md", "owner": "verification", "surface": "product", "cost": "unmeasured", "edges": [{"kind": "runtime-input", "to": "file:.github/workflows/paper-proof.yml"}, {"kind": "test-execution", "to": "test:tbook"}], "verification": {"role": "data", "roots": []}},
     {"path": "lean/preparation/portal-publication/Target.lean", "owner": "verification", "surface": "product", "cost": "unmeasured", "edges": [{"kind": "runtime-input", "to": "file:.github/workflows/paper-proof.yml"}, {"kind": "test-execution", "to": "test:tbook"}], "verification": {"role": "data", "roots": []}},
-    {"path": "lean/targets/proposition/Target.lean", "owner": "verification", "surface": "product", "cost": "unmeasured", "edges": [{"kind": "runtime-input", "to": "file:.github/workflows/paper-proof.yml"}, {"kind": "test-execution", "to": "test:tbook"}], "verification": {"role": "data", "roots": []}}
+    {"path": "lean/targets/proposition/Target.lean", "owner": "verification", "surface": "product", "cost": "unmeasured", "edges": [{"kind": "runtime-input", "to": "file:.github/workflows/paper-proof.yml"}, {"kind": "test-execution", "to": "test:tbook"}], "verification": {"role": "data", "roots": []}},
+    {"path": "lean/preparation/proposition/proposal.json", "owner": "verification", "surface": "product", "cost": "unmeasured", "edges": [{"kind": "runtime-input", "to": "file:.github/workflows/paper-proof.yml"}, {"kind": "test-execution", "to": "test:tbook"}], "verification": {"role": "data", "roots": []}},
+    {"path": "lean/preparation/proposition/audit.json", "owner": "verification", "surface": "product", "cost": "unmeasured", "edges": [{"kind": "runtime-input", "to": "file:.github/workflows/paper-proof.yml"}, {"kind": "test-execution", "to": "test:tbook"}], "verification": {"role": "data", "roots": []}}
   ],
   "project_edges": [
     {"from": "script:mathesis-paper-policy", "kind": "test-execution", "to": "test:paper-policy-tests"},

@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At L=3 the modular successor generates three directed arcs per copy as required.",
+      "clause": "cycle-family",
+      "conclusion": "Both cycles have length L. A path cannot switch from one copy to the other inside the ornament.",
+      "definitions": "Fin 2 selects the copy. The successor operation on Fin L advances around a directed cycle and keeps the first coordinate unchanged.",
+      "dependencies": "Fin addition is modular and product equality fixes each cycle index, matching the two disjoint copies.",
+      "hypotheses": "The lower bound of three gives a nonzero modulus and rules out loops and directed two-cycles.",
+      "nonvacuity": "The theorem cited in the credited development contains an actual feasible example at L=10.",
+      "quantifiers": "The two is fixed in fiveNodeLengths 2, while L ranges over natural numbers with L at least three.",
+      "scope_and_credit": "Question 1.10 ranges over all cycle and attachment counts. This registered statement takes p=2 and s=5 only.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A base with fewer than five vertices cannot satisfy the later five-attachment cardinality equality.",
+      "clause": "base",
+      "conclusion": "The least feasible length ranges over all admissible bases, rather than depending on any one prescribed base.",
+      "definitions": "Std.Asymm excludes opposite arcs and loops. The DDM predicate uses an interval bijection and one common nonnegative vertex weight.",
+      "dependencies": "Fintype.card determines the consecutive interval of labels. Set.BijOn enforces injectivity as well as surjectivity.",
+      "hypotheses": "The base DDM and asymmetry requirements apply before forming the joined graph, matching Definition 1.5.",
+      "nonvacuity": "The positive membership component of IsLeast requires existence of some finite oriented base at length ten.",
+      "quantifiers": "Membership chooses a finite vertex type, an oriented base graph and its integer labelling existentially for each candidate length.",
+      "scope_and_credit": "The base and consecutive labelling conditions originate in Definition 1.5, not in the later finite search proof.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "There is no shift variable. The cross equations directly use positive base labels g(v), so zero creates no cross arc.",
+      "clause": "join",
+      "conclusion": "The combined labels give the DDM labelling claimed for the unshifted weighted sum in the frozen statement.",
+      "definitions": "The disjoint sum preserves all base and cycle arcs. Sum.elim selects the corresponding original label in each part.",
+      "dependencies": "The separate sum injections guarantee disjoint vertex sets and make the lengths of the two label intervals add correctly.",
+      "hypotheses": "The ornament label interval starts at n+1 and ends at n+2L. The predicate also requires the joined graph to be asymmetric and DDM.",
+      "nonvacuity": "The positive length-ten witness in the cited theorem satisfies the combined DDM predicate, including the offset labels.",
+      "quantifiers": "For each chosen base and common length, a single labelling h of the full ornament must witness all join conditions.",
+      "scope_and_credit": "These operations specialize the weighted sum of Definition 1.4 at shift zero and use the labelling of Definition 1.5.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Weight zero is admitted by the magnitude condition and produces no base incidence because all base labels are positive.",
+      "clause": "weight",
+      "conclusion": "The absolute weight matches the incident base label, and weightedJoin fixes the direction of that cross arc.",
+      "definitions": "The internal weight is the sum of incoming labels minus outgoing labels. Positive weight points toward the base and negative weight away from it.",
+      "dependencies": "The signed integer sum and the integer absolute value in the frozen Lean definitions use the same labels as the paper.",
+      "hypotheses": "The base labels run from one to the base order, so opposite signs cannot describe the same cross edge and zero is excluded.",
+      "nonvacuity": "An internal directed-cycle vertex has a predecessor and successor. The minimum theorem supplies a concrete balanced example.",
+      "quantifiers": "The magnitude requirement quantifies over every ornament vertex. For each nonzero weight it requires a matching base vertex.",
+      "scope_and_credit": "The sign and unshifted magnitude conventions are taken specifically from Definitions 1.4 and 1.5.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Several cross arcs at one base vertex still count as one attachment and five requires at least five distinct vertices.",
+      "clause": "sites",
+      "conclusion": "The instantiated argument 5 enforces exactly five attachment vertices for this particular problem.",
+      "definitions": "The Finset filter ranges over the base once. Its cardinality counts distinct incident base vertices.",
+      "dependencies": "The sum-type constructors distinguish the endpoints and both directions of adjacency are included in the filter.",
+      "hypotheses": "Only cross arcs of weightedJoin contribute to the predicate. Arcs wholly in the base or the cycles do not count.",
+      "nonvacuity": "The earlier lower-bound component alone could be vacuous. Membership at ten supplies an ornament with exactly five sites.",
+      "quantifiers": "For each base vertex, attachmentNodes asks whether some ornament vertex meets it by an arc in either direction.",
+      "scope_and_credit": "The counting unit is the attachment node from Definition 1.5. The registered case does not classify other site counts.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Lengths smaller than three lie outside the cycle family; lengths from three through nine are excluded by leastness.",
+      "clause": "minimum",
+      "conclusion": "The exact numerical conclusion is ten, with both attainment and optimality represented in the Lean target.",
+      "definitions": "The feasible set includes all finite bases, consecutive labellings, two directed cycles and five attachment sites.",
+      "dependencies": "The restricted theorem at the pinned trureturing commit has precisely this IsLeast conclusion. Its proof first constructs membership and excludes smaller lengths.",
+      "hypotheses": "Every membership witness obeys the same conditions. No unknown formula for general p or s is assumed.",
+      "nonvacuity": "The membership conjunct requires an attaining example at ten, so an empty feasible set would fail the proposition.",
+      "quantifiers": "IsLeast asserts both membership of ten and a universal lower bound over every natural L in the feasible set.",
+      "scope_and_credit": "The article poses the general question. The pinned trureturing theorem supplies the exact answer only for this two-cycle five-node slice.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "5aa635f8883c528376aa781520e641dbc949d0484f1cc7c0265590e4404389a5",
+  "repository": "lean4human/L4H-20261206-181331-ADA6-DDMOGTwoCyclesFiveNodes",
+  "reviewer_operation": "site-review-d9z9f9uE0Oq8rUDVemOm_VLiU_yC6094YiYkziF0TXA",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "I checked the fixed manuscript against the literal Target.lean definitions, the paper’s Definitions 1.4–1.5 and Question 1.10, and the separately credited restricted theorem. The six clauses cover the parameter slice, orientation, consecutive labels, unshifted signed cross edges, the distinct attachment count and both halves of the numerical minimum. The other parameters of the general question are explicitly outside the frozen statement.",
+  "source_digest": "cc5161bcfd9b36a3d0f5e4767af590943e7cb642492af4d765a60ad4c7e5a733",
+  "target_id": "proposition"
+}
