@@ -9,5 +9,36 @@
   "harness_revision": "5387791f1d524bd114e7303a2df70f0a4a85bf9d",
   "repository": "lean4human/L4H-20261206-181331-ADA6-DDMOGTwoCyclesFiveNodes",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "Among two disjoint directed cycles of the same length $L\\ge 3$ that form a five-node ornament on some finite oriented base with a consecutive difference distance magic labeling, the least feasible $L$ is $10$. A common length of ten is attained and every feasible common length is at least ten.",
+          "title": "Two directed cycles with five attachment nodes have minimum common length ten",
+          "value": "This determines both attainment and the sharp lower bound for the two-cycle, five-node case of Question 1.10."
+        },
+        "zh": {
+          "statement": "两个互不相交、公共圈长为 $L\\ge 3$ 的有向圈，若能在某个具有连续差分距离幻标号的有限定向基图上形成五附接点饰图，则 $L$ 的最小可行值为 $10$。圈长为十时存在这样的构造，所有可行圈长都至少为十。",
+          "title": "两个有向圈形成五附接点饰图时的最短公共圈长是十",
+          "value": "这给出了问题 1.10 在两个圈、五个附接点时可达到的圈长及其最优下界。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Roza Aceska",
+          "McKailyn Lort",
+          "Allison Ripperger",
+          "Zach Wilcher"
+        ],
+        "locator": "Question 1.10 with p = 2 and s = 5, using Definitions 1.4–1.5; trureturing, DDMOGFiveNodeTwoCycles.twoCycles_fiveNode_minimum",
+        "path": "README.md",
+        "prior_credit": "Question and ornament construction by Roza Aceska, McKailyn Lort, Allison Ripperger and Zach Wilcher. The exact minimum in this restricted case is established by D5.S3.Combinatorics.EdgeLabeling.DDMOGFiveNodeTwoCycles.twoCycles_fiveNode_minimum at trureturing revision 2669ea7fe350f815b9d84bfff3eb4e33f3a22f6a. The general parameterized question is outside this target.",
+        "revision": "61a502c106e3e8466c9b93c5fe03f4dc6cffa684",
+        "sha256": "cc5161bcfd9b36a3d0f5e4767af590943e7cb642492af4d765a60ad4c7e5a733"
+      },
+      "state": "preparing",
+      "target_digest": "e85e7e6d63c424574f73bf25a5f6ef4b50f9b71dcfc67597550e61bcb456e3c2"
+    }
+  }
 }
