@@ -1,0 +1,108 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Among two disjoint directed cycles of the same length",
+      "id": "cycle-family",
+      "lean_fragment": "TwoCycles.fiveNodeLengths 2",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "some finite oriented base with a consecutive difference distance magic labeling",
+      "id": "base",
+      "lean_fragment": "Std.Asymm G.Adj ∧ TwoCycles.IsDDMLabeling G g",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Use the unshifted weighted sum.",
+      "id": "join",
+      "lean_fragment": "TwoCycles.UnshiftedAttachment 5 G g (TwoCycles.cycles p L) h",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Each nonzero internal weight links to its magnitude on the base, with direction determined by its sign.",
+      "id": "weight",
+      "lean_fragment": "|TwoCycles.weight H h x| = g v",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "exactly five distinct base vertices meet cross arcs",
+      "id": "sites",
+      "lean_fragment": "(TwoCycles.attachmentNodes G g H h).card = s",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "A common length of ten is attained and every feasible common length is at least ten.",
+      "id": "minimum",
+      "lean_fragment": "IsLeast (TwoCycles.fiveNodeLengths 2) 10",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-61a502c106e3e8466c9b93c5fe03f4dc6cffa684",
+  "reading": {
+    "en": {
+      "contribution": "This determines both attainment and the sharp lower bound for the two-cycle, five-node case of Question 1.10.",
+      "credit": "The paper formulates the family question and trureturing gives the proof for two cycles and five sites.",
+      "motivation": "Question 1.10 asks for the least feasible common cycle length at a fixed number of cycles and sites.",
+      "statement": "Among two disjoint directed cycles of the same length $L\\ge 3$ that form a five-node ornament on some finite oriented base with a consecutive difference distance magic labeling, the least feasible $L$ is $10$. A common length of ten is attained and every feasible common length is at least ten.",
+      "title": "Two directed cycles with five attachment nodes have minimum common length ten"
+    },
+    "zh": {
+      "contribution": "这给出了问题 1.10 在两个圈、五个附接点时可达到的圈长及其最优下界。",
+      "credit": "论文提出参数化的问题，两个圈与五个附接点的确切答案已由 trureturing 给出证明。",
+      "motivation": "问题一之十给定圈数及附接点数，询问可行的公共圈长的最小值。",
+      "statement": "两个互不相交、公共圈长为 $L\\ge 3$ 的有向圈，若能在某个具有连续差分距离幻标号的有限定向基图上形成五附接点饰图，则 $L$ 的最小可行值为 $10$。圈长为十时存在这样的构造，所有可行圈长都至少为十。",
+      "title": "两个有向圈形成五附接点饰图时的最短公共圈长是十"
+    }
+  },
+  "repository": "lean4human/L4H-20261206-181331-ADA6-DDMOGTwoCyclesFiveNodes",
+  "review_scope": {
+    "boundary_cases": "The asserted minimum includes feasibility at exactly ten and excludes every common length below ten. A feasible cycle length must be at least three.",
+    "correspondence": {
+      "conclusion": "The final IsLeast statement combines the existence of a valid length-ten construction with the universal lower bound of ten.",
+      "correspondence": "TwoCycles.cycles advances the second coordinate modulo L within each copy. The set fiveNodeLengths enumerates existence over bases and labels. Instantiating it at two and taking IsLeast at ten matches the stated problem.",
+      "definitions": "The weighted join sums incoming labels minus outgoing labels, directs each cross arc according to its sign and counts distinct incident vertices on the finite base.",
+      "hypotheses": "The base is asymmetric and has a consecutive DDM labelling. The unshifted join includes the offset consecutive bijection, weight bounds, asymmetry, DDM labelling and exactly five attachment sites.",
+      "reviewer": "site-review-d9z9f9uE0Oq8rUDVemOm_VLiU_yC6094YiYkziF0TXA",
+      "scope": "The paper asks an open family question for all p and s. This submission covers only the restricted published result with p = 2 and s = 5, credited to trureturing.",
+      "source_statement": "The frozen source asks for the smallest common length among two directed cycles which form a five-node ornament on some admissible base."
+    },
+    "dependencies": "The proposition uses Mathlib definitions of finite sums, oriented graphs, bijection on a set and IsLeast. The named trureturing theorem gives the restricted prior result.",
+    "domains": "Cycle positions are pairs in Fin 2 × Fin L with L at least three. The finite oriented base ranges over every finite type and has its own integer labels.",
+    "nonvacuity": "IsLeast supplies a construction at length ten as its membership component. Five occupied base vertices are explicitly required by the cardinality equality.",
+    "preparer": "site-publication-61a502c106e3e8466c9b93c5fe03f4dc6cffa684",
+    "reviewer": "site-review-d9z9f9uE0Oq8rUDVemOm_VLiU_yC6094YiYkziF0TXA",
+    "source_sha256": "cc5161bcfd9b36a3d0f5e4767af590943e7cb642492af4d765a60ad4c7e5a733",
+    "target_digest": "e85e7e6d63c424574f73bf25a5f6ef4b50f9b71dcfc67597550e61bcb456e3c2"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Roza Aceska",
+      "McKailyn Lort",
+      "Allison Ripperger",
+      "Zach Wilcher"
+    ],
+    "locator": "Question 1.10 with p = 2 and s = 5, using Definitions 1.4–1.5; trureturing, DDMOGFiveNodeTwoCycles.twoCycles_fiveNode_minimum",
+    "path": "README.md",
+    "prior_credit": "Question and ornament construction by Roza Aceska, McKailyn Lort, Allison Ripperger and Zach Wilcher. The exact minimum in this restricted case is established by D5.S3.Combinatorics.EdgeLabeling.DDMOGFiveNodeTwoCycles.twoCycles_fiveNode_minimum at trureturing revision 2669ea7fe350f815b9d84bfff3eb4e33f3a22f6a. The general parameterized question is outside this target.",
+    "revision": "61a502c106e3e8466c9b93c5fe03f4dc6cffa684",
+    "sha256": "cc5161bcfd9b36a3d0f5e4767af590943e7cb642492af4d765a60ad4c7e5a733"
+  },
+  "source_digest": "cc5161bcfd9b36a3d0f5e4767af590943e7cb642492af4d765a60ad4c7e5a733",
+  "sources": {
+    "README.md": {
+      "sha256": "cc5161bcfd9b36a3d0f5e4767af590943e7cb642492af4d765a60ad4c7e5a733"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\n/-!\nDefinitions adapted from the trureturing DDMOG development, Apache-2.0.\nSource revision: 2669ea7fe350f815b9d84bfff3eb4e33f3a22f6a.\n-/\n\nopen Finset\n\nopen Classical in\nnoncomputable def TwoCycles.weight {V : Type} [Fintype V] (D : Digraph V)\n    (label : V → ℤ) (vertex : V) : ℤ :=\n  (∑ v, if D.Adj v vertex then label v else 0) -\n    (∑ v, if D.Adj vertex v then label v else 0)\n\ndef TwoCycles.IsDDMLabeling {V : Type} [Fintype V] (D : Digraph V) (label : V → ℤ) : Prop :=\n  Set.BijOn label Set.univ (Set.Icc (1 : ℤ) (Fintype.card V : ℤ)) ∧\n    ∃ k : ℕ, ∀ v, TwoCycles.weight D label v = (k : ℤ)\n\nnoncomputable def TwoCycles.weightedJoin {V W : Type} [Fintype W] (G : Digraph V)\n    (g : V → ℤ) (H : Digraph W) (h : W → ℤ) : Digraph (V ⊕ W) where\n  Adj\n    | .inl v, .inl u => G.Adj v u\n    | .inr x, .inr y => H.Adj x y\n    | .inl v, .inr x => TwoCycles.weight H h x = -g v\n    | .inr x, .inl v => TwoCycles.weight H h x = g v\n\nopen Classical in\nnoncomputable def TwoCycles.attachmentNodes {V W : Type} [Fintype V] [Fintype W]\n    (G : Digraph V) (g : V → ℤ) (H : Digraph W) (h : W → ℤ) : Finset V :=\n  univ.filter fun v => ∃ x,\n    (TwoCycles.weightedJoin G g H h).Adj (.inl v) (.inr x) ∨\n    (TwoCycles.weightedJoin G g H h).Adj (.inr x) (.inl v)\n\ndef TwoCycles.UnshiftedAttachment {V W : Type} [Fintype V] [Fintype W]\n    (s : ℕ) (G : Digraph V) (g : V → ℤ) (H : Digraph W) (h : W → ℤ) : Prop :=\n  Set.BijOn h Set.univ\n    (Set.Icc ((Fintype.card V : ℤ) + 1) ((Fintype.card V : ℤ) + Fintype.card W)) ∧\n  (∀ x, TwoCycles.weight H h x = 0 ∨ ∃ v, |TwoCycles.weight H h x| = g v) ∧\n  Std.Asymm (TwoCycles.weightedJoin G g H h).Adj ∧\n  TwoCycles.IsDDMLabeling (TwoCycles.weightedJoin G g H h) (Sum.elim g h) ∧\n  (TwoCycles.attachmentNodes G g H h).card = s\n\ndef TwoCycles.cycles (p L : ℕ) [NeZero L] : Digraph (Fin p × Fin L) :=\n  ⟨fun x y => y = (x.1, x.2 + 1)⟩\n\ndef TwoCycles.fiveNodeLengths (p : ℕ) : Set ℕ :=\n  { L | ∃ hL : 3 ≤ L, letI : NeZero L := ⟨by omega⟩\n    ∃ (V : Type) (_ : Fintype V) (G : Digraph V) (g : V → ℤ) (h : Fin p × Fin L → ℤ),\n      Std.Asymm G.Adj ∧ TwoCycles.IsDDMLabeling G g ∧\n        TwoCycles.UnshiftedAttachment 5 G g (TwoCycles.cycles p L) h }\n\ndef wishpool_target_prop : Prop :=\n  IsLeast (TwoCycles.fiveNodeLengths 2) 10\n",
+    "state": "preparing",
+    "target_digest": "e85e7e6d63c424574f73bf25a5f6ef4b50f9b71dcfc67597550e61bcb456e3c2"
+  },
+  "target_id": "proposition"
+}
