@@ -12,7 +12,7 @@ runs:
     - id: ci
       uses: chrono-harness/chrono-harness-ci@62e6318c0091836188196684bef6d84b05cd441c
     - id: diagnostics
-      uses: chrono-harness/chrono-harness-diagnostics@d4e99ea00dc68209104bf9bebbcd4d59a396554a
+      uses: chrono-harness/chrono-harness-diagnostics@8ae158300cf76402585229d8d07f8c1b46bed1f0
     - id: distribution
       uses: chrono-harness/chrono-harness-distribution@b96aad48ff00023347be1f48e95ddb645f801158
     - id: host-release
