@@ -164,7 +164,7 @@ jobs:
           key: chrono-inputs-install-v1-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('.github/workflows/check.yml', '.chrono-harness/install-tools.sh', '.config/mise/conf.d/*.toml') }}-${{ hashFiles('.chrono-harness/state/tool-selection/versions.toml') }}
       - name: Install the fixed PR client
         id: pr-client
-        uses: chrono-harness/chrono-harness-pr@d80d417621a6c0e92632bbb100b8ac112f70276b
+        uses: chrono-harness/chrono-harness-pr@a4df034387c874aa868f76e6305b73ccadf56e74
       - name: Register the verified Action binaries with mise
         env:
           BOOTSTRAP: ${{ steps.host-bootstrap.outputs.executable }}
