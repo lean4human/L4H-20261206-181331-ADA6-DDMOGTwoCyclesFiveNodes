@@ -75,7 +75,7 @@ jobs:
       - name: Manifest is up to date
         run: ./tbook template manifest --check
 
-      - uses: jdx/mise-action@7e2b3c3d1450331892809a84e22e30e3f52c1e92
+      - uses: jdx/mise-action@52c224d3fd1306f28093070a2459b5ad26d3fcf7
         with:
           cache: false
           install: false
